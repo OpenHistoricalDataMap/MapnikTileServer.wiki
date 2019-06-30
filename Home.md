@@ -6,8 +6,8 @@ OHDM is a date sensitive map server like open street map.
 
 ## Contents:
 
-1. [Install Requirements](install-requirements.md)
-2. [Setup](setup.md)
-3. [Tile Server](tile_server.md)
-4. [Website Integration](website.md)
+1. [Install Requirements](install-requirements)
+2. [Setup](setup)
+3. [Tile Server](tile_server)
+4. [Website Integration](website)
 
