@@ -36,8 +36,10 @@ Email address for Let's Encrypt SSL certificate
 Postgis Database & User
 
     # Database
+    POSTGRES_HOST=postgis
     POSTGRES_USER=ohdm
     POSTGRES_PASSWORD=ohdm
+    POSTGRES_DATABASE=gis
 
 Tile Server& Mapnik style cache time in seconds
 
