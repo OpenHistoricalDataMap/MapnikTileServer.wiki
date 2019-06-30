@@ -1,5 +1,4 @@
-Tile Server
-===========
+# Tile Server
 
 The Tile Server is based on:
 
@@ -15,15 +14,13 @@ The Tile Server is based on:
     
 ![Tile Server overview](_static/tile_server.png)
 
-URL Mapping
------------
+## URL Mapping
 
 The Tile Server listen on ``https://<hostname>/tile/<year>/<month>/<day>/<zoom>/<x_pixel>/<y_pixel>.png``
 
 Example for display the World on the ``01.01.2019`` on the host ``example.com`` is
 ``https://example.com/tile/2019/01/01/0/0/0.png``
 
-Source Code
------------
+## Source Code
 
 The source code of the Flask microservice is on ``tile_server/code/app.py``

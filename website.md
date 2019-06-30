@@ -1,5 +1,4 @@
-Website Integration
-===================
+# Website Integration
 
 The website demo is in the project on ``website`` and is build with [leaflet](https://leafletjs.com/) and
 [Boostrap 4](https://getbootstrap.com/)

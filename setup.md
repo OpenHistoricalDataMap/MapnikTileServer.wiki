@@ -1,8 +1,6 @@
-Setup
-=====
+# Setup
 
-Docker
-------
+## Docker
 
 ### Network
 
@@ -21,8 +19,7 @@ To manually build every image (need to be in project directory to work)
 
 Tipp: when you build every container, get you a coffee or a cold beer, it will take some time :)
 
-Settings (.env)
----------------
+## Settings (.env)
 
 To use settings copy the `.env-example` to `.env`.
 
