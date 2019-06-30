@@ -1,5 +1,3 @@
-# Tile Server
-
 The Tile Server is based on:
 
 | Software / Framework                                                       	| Function                             	|

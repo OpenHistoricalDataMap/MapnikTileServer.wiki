@@ -1,5 +1,3 @@
-# Install Requirements
-
 The only requirement for this project is Docker & Docker-Compose.
 
 ## Docker
